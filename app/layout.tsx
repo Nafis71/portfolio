@@ -54,6 +54,7 @@ const structuredData = {
         addressCountry: "BD",
       },
       sameAs: [
+        "https://www.wikidata.org/wiki/Q142442317",
         "https://www.linkedin.com/in/nafishasantonmoy",
         "https://github.com/Nafis71",
       ],
